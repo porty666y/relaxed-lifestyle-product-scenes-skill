@@ -1,0 +1,4 @@
+interface:
+  display_name: "美国暖阳全屋产品场景"
+  short_description: "按房间逐张生成场景，锁定产品尺寸、安全区和模特一致性"
+  default_prompt: "使用 $relaxed-lifestyle-product-scenes 根据我的产品图逐张生成场景。我指定一个房间时只生成该房间的一张低成本预览，不要自动扩展为六宫格；先确认安全区和产品宽×深×高，保持产品、比例、模特与风格一致。只有我明确要求整套方案时才生成六宫格。"
